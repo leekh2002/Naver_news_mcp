@@ -1,6 +1,4 @@
-# 11주차 실습: MCP와 PCAP 기반 서버 실습
-
-이 프로젝트는 `11-lab-mcp-pcap.pdf` 실습 자료를 바탕으로 진행한 11주차 과제 저장소이다.  
+# MCP와 PCAP 기반 서버 실습
 실습의 핵심 주제는 다음 두 가지다.
 
 - MCP(Model Context Protocol) 서버 작성 및 도구 연동
@@ -16,17 +14,6 @@
 - 서버 통신 결과를 `pcapng` 파일로 캡처해 네트워크 관점에서 분석한다.
 
 ## 프로젝트 구성
-
-### `menu_mcp_server.py`
-
-가장 단순한 형태의 MCP 서버 예제이다.
-
-- `list_menu()` 도구 제공
-- `recommend_menu(preference)` 도구 제공
-- `stdio` 방식으로 실행되는 FastMCP 서버
-
-이 파일은 MCP 서버 구조를 이해하기 위한 입문 예제로 볼 수 있다.
-
 ### `naver_news_mcp.py`
 
 외부 웹 페이지를 조회하는 MCP 서버 예제이다.
@@ -72,9 +59,6 @@ MCP 개요, 도구 서버 실행, 실습 과제, 패킷 캡처 흐름을 참고�
 ├─ .venv/
 ├─ uploads/
 │  └─ test.pcapng
-├─ 11-lab-mcp-pcap.pdf
-├─ 11주차-202102671-이규혁.pdf
-├─ menu_mcp_server.py
 ├─ naver_news_mcp.py
 ├─ requirements.txt
 ├─ server.py
