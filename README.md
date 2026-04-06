@@ -28,7 +28,7 @@
 
 아래 이미지는 뉴스 MCP 서버 실행 결과 예시이다.
 
-![뉴스 MCP 서버 실행 결과](./11주차-202102671-이규혁.png)
+<img width="301" height="242" alt="Image" src="https://github.com/user-attachments/assets/b26e7b1b-cbe5-4cff-b586-33c9c1818f81" />
 
 ### `server.py`
 
